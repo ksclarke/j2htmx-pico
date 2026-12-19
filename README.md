@@ -1,4 +1,4 @@
-# j2htmx-pico [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip) ![Code: Vibe-coded](https://img.shields.io/badge/code-Vibe--coded-yellow)
+# j2htmx-pico [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip) ![AI: Vibe-coded](https://img.shields.io/badge/AI-Vibe--coded-yellow)
 
 j2htmx-pico is an opinionated Java HTML generator with support for HTMX (v4) and Pico CSS (v2). It’s a fork of
 [j2html](https://j2html.com/), but it does not maintain backward compatibility and uses its own version numbering.
