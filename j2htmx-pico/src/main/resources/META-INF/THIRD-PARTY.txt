@@ -15,3 +15,14 @@ The inherited code has been modified for j2htmx-pico. Modifications made as part
 Mozilla Public License, Version 2.0. A copy of that license is included in META-INF/licenses/MPL-2.0.txt.
 
 These terms do not replace the Apache License obligations applicable to the inherited j2html code.
+
+Pico CSS
+--------
+Project: https://picocss.com/
+Source: https://github.com/picocss/pico
+Version: 2.1.1
+License: MIT License
+Copyright: Copyright 2019-2025 Pico
+
+The minified Pico CSS stylesheet is bundled at pico/pico.min.css and is used by Pico.inlineCss(). A copy of
+its license is included in META-INF/licenses/MIT-Pico.txt.
