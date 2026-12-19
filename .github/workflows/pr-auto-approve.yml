@@ -8,6 +8,9 @@ on:
     branches:
       - main
 
+permissions:
+  pull-requests: write
+
 jobs:
   approve-pr:
     name: PR Auto-Approver
@@ -17,7 +20,7 @@ jobs:
       AUTO_PR_APPROVAL: ${{ secrets.AUTO_PR_APPROVAL }}
 
     steps:
-      - uses: hmarr/auto-approve-action@f0939ea97e9205ef24d872e76833fa908a770363 # v2.0.0
-        if: env.AUTO_PR_APPROVAL != null
+      - uses: hmarr/auto-approve-action@f0939ea97e9205ef24d872e76833fa908a770363 # v4.0.0
+        if: env.AUTO_PR_APPROVAL == 'true'
         with:
           github-token: "${{ secrets.GITHUB_TOKEN }}"

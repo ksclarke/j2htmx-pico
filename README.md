@@ -1,4 +1,4 @@
-# j2htmx-pico [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usablerelease suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip) ![Code: AI-assisted](https://img.shields.io/badge/code-AI--assisted-yellow)
+# j2htmx-pico [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip) ![Code: AI-assisted](https://img.shields.io/badge/code-AI--assisted-yellow)
 
 j2htmx-pico is an opinionated Java HTML generator with support for HTMX (v4) and Pico CSS (v2). It’s a fork of
 [j2html](https://j2html.com/), but it does not maintain backward compatibility and uses its own version numbering.
@@ -117,8 +117,8 @@ div().withClass("card").withId("main-content");
 button().withAriaHidden(true);
 // Output: <button aria-hidden="true"></button>
 
-a().withHref("/home");                                                                                                                                                                                                               —
-// Output: <a href="/home"></a> 
+a().withHref("/home");
+// Output: <a href="/home"></a>
 ```
 
 #### 2. Boolean & Flag Shorthands (`is*` and `has*`)
@@ -291,7 +291,7 @@ head(Pico.inlineCss());
 ### Layout Components, Accessibility, and HTMX Synergy
 
 Pico uses semantic HTML elements, grid layouts, and ARIA attributes for state and interactivity. Helper methods in
-`Pico` such as`Pico.container()`, `Pico.containerFluid()`, and `Pico.grid()` simplify document hierarchy:
+`Pico` such as `Pico.container()`, `Pico.containerFluid()`, and `Pico.grid()` simplify document hierarchy:
 
 ```java
 import static info.freelibrary.j2htmx.pico.TagCreator.*;
@@ -321,14 +321,16 @@ String page = html(
   ).withDataTheme("dark") // Configure dark or light color theme
 ).render();
 ```
-### Licenses
 
-This project is licensed under the Apache Software License, Version 2.0 (i.e., j2html's original license, Copyright 
-2015 David Åse) and the Mozilla Public License, Version 2.0 (for j2htmx-pico's modifications). Each module may have
-additional third party licenses that are provided in the `licenses` directory and listed in the module's THIRD-PARTY 
-licenses file (found in the module's root directory at `src/resources/META-INF/THIRD-PARTY.txt`).
+## Licenses
 
-### Contact
+This project is licensed under the Apache Software License, Version 2.0 (j2html's original license, Copyright 2015
+David Åse) and the Mozilla Public License, Version 2.0 (for j2htmx-pico's modifications). Each module lists its
+third-party notices in `src/main/resources/META-INF/THIRD-PARTY.txt` (`META-INF/THIRD-PARTY.txt` in the built jar),
+with copies of the relevant licenses in `src/main/resources/META-INF/licenses`. The `j2htmx-pico` module also bundles
+[Pico CSS](https://picocss.com/), which is licensed under the MIT License.
+
+## Contact
 
 If you encounter a problem or have a feature to suggest, submit it to the
 [issues](https://github.com/ksclarke/j2htmx-pico/issues) queue. Thanks for your interest in the project!
